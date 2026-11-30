@@ -33,5 +33,5 @@ An end-to-end healthcare operational and clinical analytics dashboard built in *
 
 ## 👤 Author
 **Momina Javed** — MS Statistics Candidate  | Data & Statistical Analyst  
-[LinkedIn](https://linkedin.com)
+[LinkedIn](www.linkedin.com/in/mominajaved65)
 
